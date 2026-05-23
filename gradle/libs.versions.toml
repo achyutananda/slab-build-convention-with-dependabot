@@ -2,7 +2,7 @@
 agp = "8.13.2"
 kotlin = "2.0.21"
 sonar = "4.4.1.3373"
-dokka = "1.9.20"
+dokka = "2.2.0"
 
 [libraries]
 build-android-gradlePlugin = { group = "com.android.tools.build", name = "gradle", version.ref = "agp" }
