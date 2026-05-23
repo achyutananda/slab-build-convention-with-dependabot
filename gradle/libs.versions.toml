@@ -1,0 +1,11 @@
+[versions]
+agp = "8.13.2"
+kotlin = "2.0.21"
+sonar = "4.4.1.3373"
+dokka = "1.9.20"
+
+[libraries]
+build-android-gradlePlugin = { group = "com.android.tools.build", name = "gradle", version.ref = "agp" }
+build-kotlin-gradlePlugin = { group = "org.jetbrains.kotlin", name = "kotlin-gradle-plugin", version.ref = "kotlin" }
+build-sonar-gradlePlugin = { group = "org.sonarsource.scanner.gradle", name = "sonarqube-gradle-plugin", version.ref = "sonar" }
+build-dokka-gradlePlugin = { group = "org.jetbrains.dokka", name = "dokka-gradle-plugin", version.ref = "dokka" }
