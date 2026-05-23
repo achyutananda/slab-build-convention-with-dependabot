@@ -1,6 +1,6 @@
 [versions]
 agp = "8.13.2"
-kotlin = "2.0.21"
+kotlin = "2.3.21"
 sonar = "4.4.1.3373"
 dokka = "1.9.20"
 
