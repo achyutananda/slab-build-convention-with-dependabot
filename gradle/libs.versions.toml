@@ -1,7 +1,7 @@
 [versions]
 agp = "8.13.2"
 kotlin = "2.0.21"
-sonar = "4.4.1.3373"
+sonar = "7.3.1.8318"
 dokka = "1.9.20"
 
 [libraries]
